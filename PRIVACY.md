@@ -25,7 +25,7 @@ If you connect Discord, Deskwide talks to the Discord program on your computer. 
 - Profile pictures can stay in a temporary cache on your computer.
 - The access is saved on your computer, encrypted for your Windows account.
 - Deskwide does not read or send messages.
-- **Disconnect** in Settings, Integrations deletes the access from your computer. You can also withdraw it in Discord, under User Settings, Authorized Apps.
+- **Disconnect** in Settings, Discord calls deletes the access from your computer. You can also withdraw it in Discord, under User Settings, Authorized Apps.
 
 ## What is kept on your computer
 
