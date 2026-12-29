@@ -1,1 +1,36 @@
-# deskwide
+![Deskwide](banner.png)
+
+# Deskwide
+
+**Your whole desktop, close at hand.** A small glass island at the top of your Windows screen. Move the mouse there and it opens; move away and it is gone.
+
+### [Download for Windows](https://github.com/gottomy2/deskwide/releases/latest)
+
+Windows 11, 64-bit. It installs for your account only and needs no administrator rights.
+
+## What it does
+
+- **Sound**: the volume of every program, outputs, and the music that is playing
+- **Mute anywhere**: the microphone and the sound, with a button or a shortcut
+- **Screens**: the brightness of your monitors, without reaching for their buttons
+- **Notifications**: in one list, with a popup when one arrives
+- **Timer, focus timer and to do**
+- **Wi-Fi, Bluetooth and downloads**
+
+And when you want them, off until you turn them on:
+
+- **Clips**: the last seconds of your screen, saved with one shortcut
+- **Window zones**: drag a window with Shift held, and it fits into a part of the screen
+- **Scenes**: one click opens programs and sets the sound, the lights and the windows
+- **Clipboard history**, **IKEA lights** and **Claude Code** sessions
+
+## Your data
+
+Your settings, clips and notes stay on your computer. The clipboard history is kept in memory only. Once a day Deskwide asks GitHub whether there is a new version, and you can turn that off.
+
+## Good to know
+
+- Windows may say that it does not know the publisher, because the installer has no paid certificate yet. Choose *More info*, then *Run anyway*.
+- Something does not work? [Open an issue](https://github.com/gottomy2/deskwide/issues). The error log is in Settings, General.
+
+Parts of the window zones follow FancyZones from [PowerToys](https://github.com/microsoft/PowerToys) (MIT). The licence comes with the program.
