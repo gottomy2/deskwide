@@ -1,162 +1,252 @@
 # How to use Deskwide
 
-The same help is in the program: open the settings and choose **Help**. There, every answer has a button that takes you to the right place.
+The same help is in the program: open the settings and choose **Help**. There, most answers have a button, **Show me**, that leads you through it step by step.
 
 ![The open island with its parts numbered from left to right](island.svg)
 
 1. **Tabs**: Sound, and what else you put there
-2. **Icons**: One click for what you use often
-3. **Bell**: Your notifications
-4. **Widget menu**: Everything else, as widgets. Edit is at its end
+2. **Widgets**: Everything else, as tiles. Edit widgets is at their end
+3. **Icons**: One click for what you use often
+4. **Bell**: Your notifications
 5. **Help**: How to do things
 6. **Settings**: Everything you can change
 
-## Begin here
+## Start here
 
-### Open and close Deskwide
+### How to use Deskwide
 
-Move the mouse to the top of the screen. Move it away, and Deskwide closes. Right Ctrl pressed twice opens it too, also over a game.
+The basics in one minute: open it, change a volume, mute a program and find your widgets.
+
+### How to open and close Deskwide
+
+Rest the mouse at the top of the screen, and move it away to close. Right Ctrl pressed twice works too, also over a game.
 
 *In the settings: Shortcuts*
 
-### Find a setting
+### How to add a widget
+
+In the settings, open All tools and turn on what you want. It comes last in Widgets on the island.
+
+*In the settings: All tools*
+
+### How to arrange widgets
+
+Open Widgets and click Edit widgets, or hold any widget. Then you can move, resize and remove them.
+
+*In Deskwide: Widgets, Edit widgets*
+
+### How to find a setting
 
 Type a word in Search, at the top left of the settings. Ctrl+F goes there.
 
-### Change how it looks
+## Tools to set up
 
-Dark, or like glass, with your colour and size.
+### How to use Clips
 
-*In the settings: Appearance*
+Save the last seconds of your screen as a video, also in a game, and paste it into Discord.
 
-### Move it to another monitor
+*In the settings: Clips*
 
-Choose the screen it lives on. The choice is there when more than one is connected.
+### How to trim Clips
 
-*In the settings: General*
+Click the scissors beside a clip and drag the two ends. The part becomes a copy for Discord or a new clip, and the original stays. In the settings of Clips you can choose to trim the original too.
 
-## Widgets, icons and tabs
+*In the settings: Clips*
 
-### Add a widget
+### How to use Zones
 
-Open the widget menu (the four squares) and press Edit. Click a name with a plus at the bottom. If it is not there, choose Widget menu for it in Features.
+Divide the screen into zones, and drop windows into them with Shift held.
 
-*In Deskwide: widget menu, Edit*
+*In the settings: Zones*
 
-### Move, resize or remove a widget
+### How to make your own Zones layout
 
-Press Edit in the widget menu, or hold any widget. Drag it to move it. The arrows on it change its size, and the minus removes it. Done ends it.
+Split the screen as you like: add zones, change their size, merge them and save the layout.
 
-*In Deskwide: widget menu, Edit*
+*In the settings: Zones*
 
-### Put an icon or a tab on the bar
+### How to keep an app out of Zones
 
-In Features, choose On the bar. Sound, Discord calls, Home and Claude Code become tabs, the rest icons. The arrows beside them change the order.
+Choose it in the list, and its windows stay as they are, also with Shift held.
 
-*In the settings: Features*
+*In the settings: Zones*
 
-### Turn something off
+### How to use Workspaces
 
-In Features, choose Off. Then it does not run at all, and you can turn it on again there.
+Arrange the windows of the programs you use together and capture them. Later one click opens them all, each in its place.
 
-*In the settings: Features*
+*In the settings: Workspaces*
 
-### Something is on, but I do not see it
+### How to use Scenes
 
-Some things wait until there is something to show: Discord calls for a call, Home for a connected hub, Claude Code for a session, Scenes for your first scene, Downloads for a download.
+One click sets the sound, the lights and more. A scene can also start by itself.
 
-*In the settings: Features*
+*In the settings: Scenes*
 
-## Every day
+### How to set up Discord
 
-### Change the volume of one program
+Press Connect and allow it in Discord. For now Discord lets in only people with an invitation from the developer. Accept it first, or use an application of your own.
 
-Open Sound. Every program that plays has a slider. The mouse wheel works on it, and a double click on the number lets you type.
+*In the settings: Discord calls*
 
-### Switch between headphones and speakers
+### How to set up IKEA Home
+
+Connect a Dirigera hub, choose your lights and switch them from Deskwide.
+
+*In the settings: IKEA Home*
+
+### How to rename IKEA Home devices
+
+Click the pencil beside a device. The new name is only in Deskwide, and the IKEA app keeps its own.
+
+*In the settings: IKEA Home*
+
+### How to set up Claude Code
+
+Its sessions have a tab, and a bell rings when one finishes or needs you.
+
+*In the settings: Claude Code*
+
+## Sound and calls
+
+### How to change or mute the volume of an app
+
+Open Sound and turn the mouse wheel over the slider of the app, or click the arrows beside its number. A click on its name mutes it.
+
+*In the settings: Sound*
+
+### How to mute the microphone or all sound
+
+Click their icons on the bar, or press Ctrl+Alt+9 for the microphone and Ctrl+Alt+0 for the sound.
+
+*In the settings: Shortcuts*
+
+### How to switch between headphones and speakers
 
 Click the output at the bottom of Sound. You can also give it a shortcut.
 
 *In the settings: Shortcuts*
 
-### Mute the microphone or the sound
+### How to change the volume of people in a call
 
-Click their icons on the bar, or press Ctrl+Alt+9 for the microphone and Ctrl+Alt+0 for the sound. You can choose other keys.
+During a Discord call, open Call. Everybody has a slider, and Max loudness holds back whoever shouts.
 
-*In the settings: Shortcuts*
+*In the settings: Discord calls*
 
-### Read notifications
+## Widgets one by one
+
+### How to use Notifications
 
 They are behind the bell. If it stays empty, allow Deskwide to read them in the settings of Windows, under Privacy & security, Notifications.
 
-*In the settings: Features*
+*In the settings: Notifications*
 
-### Set a timer
+### How to use the Timer
 
-Click the minutes on the Timer widget. Click its name for your own time, and for the focus timer with breaks.
+Open Timer, choose the minutes or type your own, and press Start.
 
-*In the settings: Focus timer*
+*In the settings: Timer*
 
-### Use it over a full-screen game
+### How to use the Focus timer
+
+Work in rounds with breaks. The breaks come by themselves, and the times are yours to change.
+
+*In the settings: Timer*
+
+### How to use To do
+
+Write a note and press Enter. A click ticks it off.
+
+*In the settings: All tools*
+
+### How to use Clipboard
+
+It keeps the last 25 texts and pictures you copied, and a click copies one again. What a password manager marks as secret never comes there. Turn it on in All tools.
+
+*In the settings: All tools*
+
+### How to use Brightness
+
+Every monitor that takes commands has a slider. With HDR on, it changes the desktop.
+
+*In the settings: All tools*
+
+### How to use Bluetooth
+
+Rest the mouse on a device to connect it. Add device looks for new ones.
+
+*In the settings: All tools*
+
+### How to use Wi-Fi
+
+Rest the mouse on a network to connect to it.
+
+*In the settings: All tools*
+
+### How to use Downloads
+
+The closed island shows how a download goes, for Steam and for browsers. The rest is in Downloads. From browsers it shows what goes to the Downloads folder.
+
+*In the settings: All tools*
+
+## Make it yours
+
+### How to change the look of Deskwide
+
+Dark or like glass, with your colour and size. The taskbar can match it: clear, frosted or solid.
+
+*In the settings: Appearance*
+
+### How to change shortcuts
+
+Click one on the page Shortcuts and press the new keys.
+
+*In the settings: Shortcuts*
+
+### How to put an icon or a tab on the bar
+
+In All tools, choose On the bar. Edit widgets on the island changes the order: drag a name or an icon there.
+
+*In the settings: All tools*
+
+### How to turn a tool off
+
+In All tools, click its switch. Then it does not run at all. Its settings stay for when you turn it on again.
+
+*In the settings: All tools*
+
+### How to use Deskwide over a full-screen game
 
 Deskwide hides there. Add the game to the list, and it stays.
 
+*In the settings: Appearance*
+
+### How to move Deskwide to another monitor
+
+Choose the screen it lives on. The choice is there when more than one is connected.
+
+*In the settings: Appearance*
+
+## Updates and problems
+
+### A tool is on, but I cannot see it
+
+Some wait until there is something to show: Discord calls for a call, Home for a connected hub, Claude Code for a session, Scenes and Workspaces for your first one, Downloads for a download.
+
+### How to update Deskwide
+
+The bell tells you about a new version, and one click installs it. What has changed is on the page What is new, under Help.
+
 *In the settings: General*
 
-## When you want more
-
-### Save the last seconds of the screen
-
-Turn Clips on in Features. Then Ctrl+Alt+8 saves what was just on the main screen, also in a game.
-
-*In the settings: Clips*
-
-### Fit windows into parts of the screen
-
-Turn Zones on. Then drag a window with Shift held, and drop it on a zone.
-
-*In the settings: Zones*
-
-### Set many things with one click
-
-Make a scene: it can open programs and set the sound, the lights and the windows. It can also start by itself.
-
-*In the settings: Scenes*
-
-### Connect Discord
-
-Press Connect and allow it in Discord. For now Discord lets in only people with an invitation from the developer. Accept it first, or use an application of your own.
-
-*In the settings: Integrations*
-
-### Connect IKEA lights
-
-You need a Dirigera hub in the same network.
-
-*In the settings: Integrations*
-
-### Follow Claude Code
-
-Its sessions have a tab, and a bell rings when one finishes or needs you.
-
-*In the settings: Integrations*
-
-## Keep it well
-
-### Move my settings to another computer
+### How to move your settings to another computer
 
 Save a copy here, and restore it there.
 
 *In the settings: General*
 
-### Get a new version
+### How to report a problem
 
-The bell tells you about it, and one click installs it. What is new in it is at the top of Help.
+Open the error log below, and describe the problem at github.com/gottomy2/deskwide/issues. Issues are public, so look through the log before you add it.
 
-*In the settings: General*
-
-### Something does not work
-
-Open the error log, and describe the problem at github.com/gottomy2/deskwide/issues. Issues are public, so look through the log before you add it.
-
-*In the settings: General*
+*In the settings: Help*
