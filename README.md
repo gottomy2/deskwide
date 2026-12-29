@@ -26,7 +26,7 @@ And when you want them, off until you turn them on:
 
 ## Your data
 
-Your settings, clips and notes stay on your computer. The clipboard history is kept in memory only. Once a day Deskwide asks GitHub whether there is a new version, and you can turn that off.
+Your settings, clips and notes stay on your computer. The clipboard history is kept in memory only. Once a day Deskwide asks GitHub whether there is a new version, and you can turn that off. More in the [privacy policy](PRIVACY.md).
 
 ## Good to know
 
