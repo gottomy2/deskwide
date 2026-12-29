@@ -8,7 +8,8 @@ The same help is in the program: open the settings and choose **Help**. There, e
 2. **Icons**: One click for what you use often
 3. **Bell**: Your notifications
 4. **Widget menu**: Everything else, as widgets. Edit is at its end
-5. **Settings**: Everything you can change
+5. **Help**: How to do things
+6. **Settings**: Everything you can change
 
 ## Begin here
 
@@ -150,7 +151,7 @@ Save a copy here, and restore it there.
 
 ### Get a new version
 
-The bell tells you about it, and one click installs it.
+The bell tells you about it, and one click installs it. What is new in it is at the top of Help.
 
 *In the settings: General*
 
