@@ -24,6 +24,10 @@ And when you want them, off until you turn them on:
 - **Scenes**: one click opens programs and sets the sound, the lights and the windows
 - **Clipboard history**, **IKEA lights** and **Claude Code** sessions
 
+## How to use it
+
+The [guide](GUIDE.md) says how to add widgets, choose what is on the bar, save clips and more. The same help is in the program, in Settings, Help.
+
 ## Your data
 
 Your settings, clips and notes stay on your computer. The clipboard history is kept in memory only. Once a day Deskwide asks GitHub whether there is a new version, and you can turn that off. More in the [privacy policy](PRIVACY.md).
