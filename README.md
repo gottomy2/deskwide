@@ -22,6 +22,9 @@ And when you want them, off until you turn them on:
 - **Clips**: the last seconds of your screen, saved with one shortcut, and trimmed on the island
 - **Window zones**: drag a window with Shift held, and it fits into a part of the screen
 - **Workspaces**: one click opens the programs you use together, each window in its place
+- **Keep awake**: the computer does not go to sleep for a time you choose, or while a program runs
+- **Color Picker**: copy the color of anything on the screen
+- **Grab and Move**: hold Alt and drag a window by any part of it
 - **Scenes**: one click sets the sound, the lights and more
 - **Clipboard history**, **IKEA lights** and **Claude Code** sessions
 

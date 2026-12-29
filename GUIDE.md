@@ -137,7 +137,7 @@ During a Discord call, open Call. Everybody has a slider, and Max loudness holds
 
 ### How to use Notifications
 
-They are behind the bell. If it stays empty, allow Deskwide to read them in the settings of Windows, under Privacy & security, Notifications.
+They are behind the bell, and a quiet bell can ring with each new one. Its page in the settings has a switch for every program. If it stays empty, allow Deskwide to read them in the settings of Windows, under Privacy & security, Notifications.
 
 *In the settings: Notifications*
 
@@ -152,6 +152,24 @@ Open Timer, choose the minutes or type your own, and press Start.
 Work in rounds with breaks. The breaks come by themselves, and the times are yours to change.
 
 *In the settings: Timer*
+
+### How to use Keep awake
+
+Open Keep awake, choose for how long, and press Start. The computer does not go to sleep before that.
+
+*In the settings: Keep awake*
+
+### How to use Color Picker
+
+Press Win+Shift+C or open Color Picker, then click anything on the screen. Its color is copied, and Ctrl+V pastes it.
+
+*In the settings: Color Picker*
+
+### How to use Grab and Move
+
+Hold Alt and drag a window by any part of it. With the right button you change its size.
+
+*In the settings: Grab and Move*
 
 ### How to use To do
 
@@ -193,13 +211,13 @@ The closed island shows how a download goes, for Steam and for browsers. The res
 
 ### How to change the look of Deskwide
 
-Dark or like glass, with your colour and size. The taskbar can match it: clear, frosted or solid.
+Dark or like glass, with your color and size. The taskbar can match it: clear, frosted or solid.
 
 *In the settings: Appearance*
 
 ### How to change shortcuts
 
-Click one on the page Shortcuts and press the new keys.
+Click one on the page Shortcuts and press the new keys. Those of a tool are on its own page too.
 
 *In the settings: Shortcuts*
 
@@ -219,13 +237,13 @@ In All tools, click its switch. Then it does not run at all. Its settings stay f
 
 Deskwide hides there. Add the game to the list, and it stays.
 
-*In the settings: Appearance*
+*In the settings: General*
 
 ### How to move Deskwide to another monitor
 
 Choose the screen it lives on. The choice is there when more than one is connected.
 
-*In the settings: Appearance*
+*In the settings: General*
 
 ## Updates and problems
 
