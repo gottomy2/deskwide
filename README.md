@@ -19,9 +19,10 @@ Windows 11, 64-bit. It installs for your account only and needs no administrator
 
 And when you want them, off until you turn them on:
 
-- **Clips**: the last seconds of your screen, saved with one shortcut
+- **Clips**: the last seconds of your screen, saved with one shortcut, and trimmed on the island
 - **Window zones**: drag a window with Shift held, and it fits into a part of the screen
-- **Scenes**: one click opens programs and sets the sound, the lights and the windows
+- **Workspaces**: one click opens the programs you use together, each window in its place
+- **Scenes**: one click sets the sound, the lights and more
 - **Clipboard history**, **IKEA lights** and **Claude Code** sessions
 
 ## How to use it
@@ -35,6 +36,6 @@ Your settings, clips and notes stay on your computer. The clipboard history is k
 ## Good to know
 
 - Windows may say that it does not know the publisher, because the installer has no paid certificate yet. Choose *More info*, then *Run anyway*.
-- Something does not work? [Open an issue](https://github.com/gottomy2/deskwide/issues). The error log is in Settings, General.
+- Something does not work? [Open an issue](https://github.com/gottomy2/deskwide/issues). The error log is in Settings, Help.
 
 Parts of the window zones follow FancyZones from [PowerToys](https://github.com/microsoft/PowerToys) (MIT). The licence comes with the program.
