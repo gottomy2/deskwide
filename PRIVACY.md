@@ -1,6 +1,6 @@
 # Privacy
 
-*Last updated: 29 December 2026*
+*Last updated: 30 December 2026*
 
 Deskwide is a desktop program for Windows. It has no accounts, no ads and no analytics, and its developer has no server that receives your data. What it knows stays on your computer.
 
@@ -30,13 +30,14 @@ If you connect Discord, Deskwide talks to the Discord program on your computer. 
 ## What is kept on your computer
 
 - Your settings, shortcuts, scenes, window layouts, timer and to-do notes, with copies of them from the last days
+- Copies of the pictures and videos you add as wallpapers
 - The names of programs and sound devices, with the volumes you chose, and which window belongs to which zone
 - The access to Discord and to the IKEA hub, encrypted
 - An error log. Nobody receives it unless you send it yourself
 
 ## What is only in memory
 
-- **Notifications** are shown and not saved by Deskwide.
+- **Notifications** are shown and not saved by Deskwide. When you click one, Deskwide looks up in the notifications Windows keeps on this computer what it should open.
 - **Clipboard history**, if you turn it on, keeps the last things you copied until Deskwide closes. It leaves out what password managers mark as secret.
 - **Clips**, if you turn them on, keep the last part of your main screen and its sound in memory, and your microphone only if you allow it. A file is made only when you save a clip. Clips can contain other people's voices, so ask before you share them.
 

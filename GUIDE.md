@@ -17,6 +17,10 @@ The same help is in the program: open the settings and choose **Help**. There, m
 
 The basics in one minute: open it, change a volume, mute a program and find your widgets.
 
+### How to set up your desktop with Scenes and Wallpapers
+
+Choose a ready-made scene, only a wallpaper, or something of your own. You see it at once, and can take it back.
+
 ### How to open and close Deskwide
 
 Rest the mouse at the top of the screen, and move it away to close. Right Ctrl pressed twice works too, also over a game.
@@ -39,6 +43,10 @@ Open Widgets and click Edit widgets, or hold any widget. Then you can move, resi
 
 Type a word in Search, at the top left of the settings. Ctrl+F goes there.
 
+### How to see the first steps again
+
+The desktop, the look, the tools and the connections, one after another. What you have set stays until you change it.
+
 ## Tools to set up
 
 ### How to use Clips
@@ -52,6 +60,30 @@ Save the last seconds of your screen as a video, also in a game, and paste it in
 Click the scissors beside a clip and drag the two ends. The part becomes a copy for Discord or a new clip, and the original stays. In the settings of Clips you can choose to trim the original too.
 
 *In the settings: Clips*
+
+### How to use Wallpapers
+
+Choose a wallpaper that moves for each screen, or add your own videos and pictures. It stops by itself when windows cover it.
+
+*In the settings: Wallpapers*
+
+### How to add your own Wallpapers
+
+Click Add files and choose videos or pictures, or drop them on the page. Your files stay where they are, and Deskwide keeps a copy.
+
+*In the settings: Wallpapers*
+
+### How to bring a photo to life in Wallpapers
+
+Click Edit beside a picture and turn on rain, snow, fog, light or water. Paint where an effect should be, and your picture stays as it is.
+
+*In the settings: Wallpapers*
+
+### How to choose the frame in Wallpapers
+
+Drag the picture in the preview, and zoom with the wheel or the Zoom slider. A wide and an upright screen each keep a frame of their own.
+
+*In the settings: Wallpapers*
 
 ### How to use Zones
 
@@ -77,9 +109,21 @@ Arrange the windows of the programs you use together and capture them. Later one
 
 *In the settings: Workspaces*
 
-### How to use Scenes
+### How to use ready-made Scenes
 
-One click sets the sound, the lights and more. A scene can also start by itself.
+Nine ready-made scenes, each with a wallpaper and colors that go with it. Use one, go back to before, or add it to yours and change it.
+
+*In the settings: Scenes*
+
+### How to make your own Scenes
+
+One click sets the wallpaper, the look, the sound, the lights and more. Back to before undoes it, and a scene can also start by itself.
+
+*In the settings: Scenes*
+
+### How to change Wallpaper effects in Scenes
+
+Open a scene and click Edit beside Effects of the wallpaper. Rain, light, time of day and speed then belong to this scene only, and Wallpapers keeps its own.
 
 *In the settings: Scenes*
 
@@ -137,7 +181,13 @@ During a Discord call, open Call. Everybody has a slider, and Max loudness holds
 
 ### How to use Notifications
 
-They are behind the bell, and a quiet bell can ring with each new one. Its page in the settings has a switch for every program. If it stays empty, allow Deskwide to read them in the settings of Windows, under Privacy & security, Notifications.
+A click on one opens what it is about, also on the one that pops up. They wait behind the bell, and a quiet bell can ring with each new one. Its page in the settings has a switch for every program. If it stays empty, allow Deskwide to read them in the settings of Windows, under Privacy & security, Notifications.
+
+*In the settings: Notifications*
+
+### How to see Notifications only once
+
+Choose whether new ones pop up in Deskwide, in the corner of Windows, or in both.
 
 *In the settings: Notifications*
 
@@ -215,6 +265,18 @@ Dark or like glass, with your color and size. The taskbar can match it: clear, f
 
 *In the settings: Appearance*
 
+### How to change the windows of other programs
+
+Choose the shape of their corners, and outline the active one in your color. Without Deskwide they look as before.
+
+*In the settings: Appearance*
+
+### How to make the Border of windows flow
+
+A light in your color goes around the active window: once when you switch to it, or all the time. It rests on battery, and when animations are off in Windows.
+
+*In the settings: Appearance*
+
 ### How to change shortcuts
 
 Click one on the page Shortcuts and press the new keys. Those of a tool are on its own page too.
@@ -235,13 +297,13 @@ In All tools, click its switch. Then it does not run at all. Its settings stay f
 
 ### How to use Deskwide over a full-screen game
 
-Deskwide hides there. Add the game to the list, and it stays.
+Deskwide hides there. Add the game to the list, and it stays. Over browsers it stays by itself, unless you turn off Stay over browsers.
 
 *In the settings: General*
 
-### How to move Deskwide to another monitor
+### How to have Deskwide on another monitor, or on all
 
-Choose the screen it lives on. The choice is there when more than one is connected.
+Choose the main screen, all of them, or only some. The choice is there when more than one is connected.
 
 *In the settings: General*
 

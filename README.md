@@ -12,7 +12,7 @@ Windows 11, 64-bit. It installs for your account only and needs no administrator
 
 - **Sound**: the volume of every program, outputs, and the music that is playing
 - **Mute anywhere**: the microphone and the sound, with a button or a shortcut
-- **Screens**: the brightness of your monitors, without reaching for their buttons
+- **Screens**: the brightness of your monitors, without reaching for their buttons. The island can be on one of them or on all
 - **Notifications**: in one list, with a popup when one arrives
 - **Timer, focus timer and to do**
 - **Wi-Fi, Bluetooth and downloads**
@@ -20,12 +20,13 @@ Windows 11, 64-bit. It installs for your account only and needs no administrator
 And when you want them, off until you turn them on:
 
 - **Clips**: the last seconds of your screen, saved with one shortcut, and trimmed on the island
+- **Wallpapers**: a video or a picture that moves behind your windows, and your own photos brought to life. The nine that come with it were made with the help of AI, and are for use in Deskwide only
 - **Window zones**: drag a window with Shift held, and it fits into a part of the screen
 - **Workspaces**: one click opens the programs you use together, each window in its place
 - **Keep awake**: the computer does not go to sleep for a time you choose, or while a program runs
 - **Color Picker**: copy the color of anything on the screen
 - **Grab and Move**: hold Alt and drag a window by any part of it
-- **Scenes**: one click sets the sound, the lights and more
+- **Scenes**: one click sets the wallpaper, the look, the sound, the lights and more. Nine are ready to use
 - **Clipboard history**, **IKEA lights** and **Claude Code** sessions
 
 ## How to use it
